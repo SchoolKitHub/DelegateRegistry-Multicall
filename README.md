@@ -320,5 +320,3 @@ This PoC demonstrates a vulnerability found using the Glider query engine. To su
 ## License
 
 This proof of concept is provided under the MIT license for educational purposes.
-
-**Remember: Always practice responsible disclosure!**
